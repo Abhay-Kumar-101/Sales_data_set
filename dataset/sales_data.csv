@@ -1,0 +1,13 @@
+Date,Month,Product,Region,Sales,Profit,Quantity
+2026-01-05,Jan,Laptop,North,50000,10000,5
+2026-01-12,Jan,Mobile,South,30000,6000,10
+2026-01-20,Jan,Tablet,East,20000,4000,8
+2026-02-05,Feb,Laptop,West,60000,12000,6
+2026-02-12,Feb,Mobile,North,35000,7000,12
+2026-02-20,Feb,Tablet,South,25000,5000,9
+2026-03-05,Mar,Laptop,East,70000,15000,7
+2026-03-12,Mar,Mobile,West,40000,8000,13
+2026-03-20,Mar,Tablet,North,28000,5500,10
+2026-04-05,Apr,Laptop,South,65000,13000,6
+2026-04-12,Apr,Mobile,East,45000,9000,14
+2026-04-20,Apr,Tablet,West,32000,6500,11
